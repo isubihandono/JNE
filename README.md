@@ -1,6 +1,8 @@
-# JNE
+# JNE (PT Jala Niaga Elok)
 
-Sistem Informasi Operasional Logistik Pengiriman (Shipment Control) & Manajemen Inventaris (Stationery Inventory System) berbasis PHP (CodeIgniter 3) dan MySQL.
+Sistem Informasi Operasional Logistik Pengiriman (*Shipment Control*) & Manajemen Inventaris (*Stationery Inventory System*) berbasis PHP (CodeIgniter 3) dan MySQL.
+
+> 📌 **Catatan Portofolio / Perjalanan Karir**: Aplikasi ini pernah dikembangkan dan digunakan di **PT Jala Niaga Elok** sebagai bagian dari sistem operasional pengiriman logistik & manajemen inventaris perusahaan.
 
 ## 📁 Struktur Project & Modul
 
