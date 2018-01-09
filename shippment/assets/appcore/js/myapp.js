@@ -1,0 +1,1 @@
+function mybaseurl(){return window.location.origin+"/shippment/";}

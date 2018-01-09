@@ -1,0 +1,9 @@
+# IDE & OS
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+
+# Temporary / Log files
+*.log
