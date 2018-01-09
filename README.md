@@ -2,6 +2,12 @@
 
 Sistem Informasi Operasional Logistik Pengiriman (*Shipment Control*) & Manajemen Inventaris (*Stationery Inventory System*) berbasis PHP (CodeIgniter 3) dan MySQL.
 
+![CodeIgniter](https://img.shields.io/badge/CODEIGNITER-3.X-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-7.X-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MYSQL-5.7-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/BOOTSTRAP-3.X-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/JQUERY-3.X-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+
 > 📌 **Catatan Portofolio / Perjalanan Karir**: Aplikasi ini pernah dikembangkan dan digunakan secara langsung di **PT Jala Niaga Elok** sebagai bagian dari sistem operasional pengiriman logistik & manajemen inventaris perusahaan.
 
 ---
